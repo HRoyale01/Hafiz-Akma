@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RGBA & HSLA Demo</title>
+  <style>
+    /* Buttons with RGBA */
+    .btn-rgba {
+      background-color: rgba(255, 99, 71, 0.8); /* tomato with transparency */
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+      margin-right: 10px;
+    }
+
+    .btn-rgba:hover {
+      background-color: rgba(255, 99, 71, 1);
+      transform: translateY(-2px);
+    }
+
+    /* Buttons with HSLA */
+    .btn-hsla {
+      background-color: hsla(0, 91%, 59%, 0.8); /* semi-transparent green */
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    .btn-hsla:hover {
+      background-color: rgb(190, 56, 56);
+      transform: translateY(-2px);
+    }
+
+  </style>
+</head>
+<body>
+
+  <main>
+    <button class="btn-rgba">RGBA Button</button>
+    <button class="btn-hsla">HSLA Button</button>
+  </main>
+</body>
+</html>
+
